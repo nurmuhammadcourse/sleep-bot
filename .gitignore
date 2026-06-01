@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+mahsulotlar.txt
+lugat.txt
+talabalar.csv
+vazifalar.json
+build/
+dist/
+*.spec
